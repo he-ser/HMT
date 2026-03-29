@@ -1,0 +1,6 @@
+.env
+chroma_db/
+bm25_index.json
+uploaded_docs/
+__pycache__/
+*.pyc
