@@ -1,5 +1,6 @@
 .env
 chroma_db/
+data/
 bm25_index.json
 uploaded_docs/
 __pycache__/
